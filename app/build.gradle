@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.rhymeforge.app'
+  compileSdk 34
+  defaultConfig { applicationId 'com.rhymeforge.app'; minSdk 26; targetSdk 34; versionCode 1; versionName '0.1' }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.11.0' }
